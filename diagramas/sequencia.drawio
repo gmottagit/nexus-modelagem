@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="rlmovpaGpXLcqOt4bJhQ">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L1" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;" value="aluno1 : Aluno" vertex="1">
+          <mxGeometry height="670" width="40" x="80" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=30;fillColor=#FFFFCC;strokeColor=#000000;" value=": Tarefa" vertex="1">
+          <mxGeometry height="660" width="100" x="450" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=30;fillColor=#FFFFCC;strokeColor=#000000;" value="entrega1 : Entrega" vertex="1">
+          <mxGeometry height="285" width="100" x="800" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="A0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="560" width="10" x="95" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="A1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="100" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="A2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="290" width="10" x="100" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="T1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="495" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="E1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="110" width="10" x="845" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="E2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="850" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="M1" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=8;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="130" />
+              <mxPoint x="170" y="160" />
+            </Array>
+            <mxPoint x="110" y="130" as="sourcePoint" />
+            <mxPoint x="110" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T_M1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="1: consultarTarefasPendentes()" vertex="1">
+          <mxGeometry height="20" width="240" x="175" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="M2" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;endArrow=block;endFill=1;endSize=8;curved=0;rounded=0;" value="2: verificarPrazoExcedido():boolean">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="210" as="sourcePoint" />
+            <mxPoint x="495" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R2" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;curved=0;rounded=0;" value="prazoExcedido">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="495" y="250" as="sourcePoint" />
+            <mxPoint x="105" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M4" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=8;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="350" />
+              <mxPoint x="170" y="385" />
+            </Array>
+            <mxPoint x="110" y="350" as="sourcePoint" />
+            <mxPoint x="110" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T_M4" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="4: [prazoExcedido = false]&lt;br&gt;entrega := submeterEntrega(arquivos:File[]):Entrega" vertex="1">
+          <mxGeometry height="40" width="300" x="175" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="M41" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;curved=0;rounded=0;" value="&amp;lt;&amp;lt;create&amp;gt;&amp;gt;&lt;br&gt;4.1: new Entrega(arquivos:File[])">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="430" as="sourcePoint" />
+            <mxPoint x="800" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M42" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;endArrow=block;endFill=1;endSize=8;curved=0;rounded=0;" value="4.2: fazerEnvio()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="490" as="sourcePoint" />
+            <mxPoint x="845" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M421" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=8;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="515" />
+              <mxPoint x="910" y="545" />
+            </Array>
+            <mxPoint x="860" y="515" as="sourcePoint" />
+            <mxPoint x="860" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T_M421" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="4.2.1: atualizarStatus(Entregue)" vertex="1">
+          <mxGeometry height="20" width="220" x="915" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="R42" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;curved=0;rounded=0;" value="status = Entregue">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="845" y="600" as="sourcePoint" />
+            <mxPoint x="110" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
